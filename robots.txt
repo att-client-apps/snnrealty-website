@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /brochures/
+Sitemap: https://snnrealty.com/sitemap.xml

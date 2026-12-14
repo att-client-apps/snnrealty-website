@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a2b3c" />
+      <stop offset="1" stop-color="#34506a" />
+    </linearGradient>
+    <pattern id="w" width="22" height="26" patternUnits="userSpaceOnUse">
+      <rect width="22" height="26" fill="#4a6580" />
+      <rect x="4" y="5" width="10" height="13" fill="#9fb4c8" opacity=".5" />
+    </pattern>
+  </defs>
+  <rect width="1400" height="600" fill="url(#g)" />
+  <rect x="0" y="304" width="129" height="296" fill="url(#w)" opacity="0.55" />
+  <rect x="142" y="203" width="70" height="397" fill="url(#w)" opacity="0.85" />
+  <rect x="222" y="420" width="112" height="180" fill="url(#w)" opacity="0.85" />
+  <rect x="354" y="209" width="91" height="391" fill="url(#w)" opacity="0.85" />
+  <rect x="466" y="414" width="90" height="186" fill="url(#w)" opacity="0.55" />
+  <rect x="568" y="105" width="134" height="495" fill="url(#w)" opacity="0.55" />
+  <rect x="722" y="154" width="83" height="446" fill="url(#w)" opacity="0.85" />
+  <rect x="820" y="82" width="123" height="518" fill="url(#w)" opacity="0.7" />
+  <rect x="957" y="418" width="120" height="182" fill="url(#w)" opacity="0.55" />
+  <rect x="1085" y="247" width="122" height="353" fill="url(#w)" opacity="0.7" />
+  <rect x="1219" y="383" width="73" height="217" fill="url(#w)" opacity="0.85" />
+  <rect x="1300" y="339" width="85" height="261" fill="url(#w)" opacity="0.55" />
+  <rect y="596" width="1400" height="4" fill="#b08d57" />
+</svg>
