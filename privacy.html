@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
       rel="stylesheet"
     />
     <link rel="canonical" href="https://snnrealty.com/privacy.html" />
@@ -31,6 +31,11 @@
     <meta name="theme-color" content="#1a2b3c" />
   </head>
   <body class="pb-20 lg:pb-0 bg-background-light font-display text-slate-900 antialiased">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-bold focus:text-primary"
+      >Skip to content</a
+    >
     <header
       class="sticky top-0 z-40 w-full bg-background-light/90 backdrop-blur-md border-b border-primary/10"
     >
@@ -40,9 +45,9 @@
             ><img
               src="assets/img/logo.png"
               alt="SNN Realty"
-              width="220"
-              height="117"
-              class="h-11 md:h-14 w-auto"
+              width="640"
+              height="232"
+              class="logo h-12 md:h-16 w-auto"
           /></a>
           <nav class="hidden lg:flex items-center gap-8">
             <a
@@ -119,12 +124,12 @@
       <div class="flex items-center justify-between h-16 px-4 sm:px-6 shrink-0">
         <a href="index.html" class="flex items-center" aria-label="SNN Realty home"
           ><img
-            src="assets/img/logo-light.png"
+            src="assets/img/logo.png"
             alt="SNN Realty"
-            width="220"
-            height="117"
+            width="640"
+            height="232"
             loading="lazy"
-            class="h-11 w-auto" /></a
+            class="h-12 w-auto" /></a
         ><button
           id="menu-close"
           class="h-11 w-11 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20"
@@ -289,8 +294,8 @@
         >
       </div>
     </div>
-    <main class="mx-auto max-w-3xl px-4 py-12 md:py-20 sm:px-6">
-      <h1 class="text-3xl md:text-5xl font-black tracking-tight mb-3">Privacy Policy</h1>
+    <main id="main" class="mx-auto max-w-3xl px-4 py-12 md:py-20 sm:px-6">
+      <h1 class="font-serif text-3xl md:text-5xl font-bold tracking-tight mb-3">Privacy Policy</h1>
       <p class="text-sm text-slate-400 mb-10">Last updated: 9 October 2026</p>
       <h2 class="text-xl font-bold mt-8 mb-2">What we collect</h2>
       <p class="text-slate-600 leading-relaxed">
@@ -325,15 +330,20 @@
           <div>
             <a href="index.html" class="inline-block mb-6" aria-label="SNN Realty home"
               ><img
-                src="assets/img/logo-light.png"
+                src="assets/img/logo.png"
                 alt="SNN Realty"
-                width="220"
-                height="117"
+                width="640"
+                height="232"
                 loading="lazy"
-                class="h-16 w-auto"
+                class="h-20 w-auto"
             /></a>
-            <p class="text-sm leading-relaxed">
-              Commercial buildings, pre-leased investment assets and land across Bengaluru.
+            <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-gold-light">
+              Real Estate | Investments | Advisory
+            </p>
+            <p class="mt-3 font-serif text-lg italic text-white">Property Meets Prestige.</p>
+            <p class="mt-2 text-sm leading-relaxed">
+              A premium real estate and investment advisory firm creating meaningful value through
+              exceptional properties.
             </p>
           </div>
           <div>
@@ -347,6 +357,7 @@
               </li>
               <li><a class="hover:text-white" href="properties.html#Land">Land</a></li>
               <li><a class="hover:text-white" href="about.html">About us</a></li>
+              <li><a class="hover:text-white" href="index.html#expertise">What we do</a></li>
               <li><a class="hover:text-white" href="privacy.html">Privacy policy</a></li>
             </ul>
           </div>
