@@ -5,6 +5,19 @@
       document.documentElement.classList.add("js");
     </script>
     <meta charset="utf-8" />
+    <script>
+      (function () {
+        try {
+          var d = document.documentElement;
+          if (
+            !sessionStorage.getItem("snn_intro") &&
+            !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)
+          ) {
+            d.classList.add("intro-on");
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>About SNN Realty | Property Meets Prestige</title>
     <meta
@@ -34,6 +47,16 @@
     <meta name="theme-color" content="#1a2b3c" />
   </head>
   <body class="pb-20 lg:pb-0 bg-background-light font-display text-slate-900 antialiased">
+    <div id="intro" role="dialog" aria-label="SNN Realty welcome">
+      <canvas id="intro-canvas" aria-hidden="true"></canvas
+      ><img
+        class="intro-static"
+        src="assets/img/logo-3d.jpg"
+        alt="SNN Realty"
+        width="1024"
+        height="1024"
+      /><button type="button" id="intro-skip">Skip intro</button>
+    </div>
     <a
       href="#main"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-bold focus:text-primary"
@@ -41,7 +64,7 @@
     >
     <header
       data-overlay
-      class="hdr is-solid sticky top-0 z-40 w-full bg-background-light/90 backdrop-blur-md border-b border-primary/10"
+      class="hdr is-solid sticky top-0 z-40 w-full bg-night/95 backdrop-blur-md border-b border-white/10"
     >
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16 md:h-20">
@@ -68,7 +91,7 @@
               >About</a
             ><a
               class="nav-link text-sm font-semibold hover:text-primary/70 transition-colors"
-              href="index.html#contact"
+              href="contact.html"
               >Contact</a
             >
           </nav>
@@ -117,7 +140,7 @@
     </header>
     <div
       id="mobile-menu"
-      class="fixed inset-0 z-[60] lg:hidden bg-primary text-white flex flex-col invisible opacity-0 transition-opacity duration-300"
+      class="fixed inset-0 z-[60] lg:hidden bg-night text-white flex flex-col invisible opacity-0 transition-opacity duration-300"
       role="dialog"
       aria-modal="true"
       aria-label="Menu"
@@ -216,7 +239,7 @@
                 <path d="M5 12h14" />
                 <path d="m12 5 7 7-7 7" /></svg></span></a
           ><a
-            href="index.html#contact"
+            href="contact.html"
             class="mm-item group flex items-center justify-between py-5 border-b border-white/10 opacity-0 translate-y-4"
             ><span class="flex items-center gap-4"
               ><span class="text-xs font-bold text-accent w-6">04</span
@@ -262,7 +285,7 @@
           >
         </div>
       </div>
-      <div class="shrink-0 px-6 pb-8 pt-4 border-t border-white/10 space-y-3 bg-primary">
+      <div class="shrink-0 px-6 pb-8 pt-4 border-t border-white/10 space-y-3 bg-night">
         <a
           href="tel:+918088856359"
           class="flex items-center justify-center gap-2 w-full bg-white text-primary py-4 rounded-xl font-bold"
@@ -447,7 +470,7 @@
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" /></svg></span></a
             ><a
-              href="index.html#contact"
+              href="contact.html"
               class="reveal group flex flex-col rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl"
               style="--d: 80ms"
               ><span
@@ -558,7 +581,7 @@
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" /></svg></span></a
             ><a
-              href="index.html#contact"
+              href="contact.html"
               class="reveal group flex flex-col rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl"
               style="--d: 0ms"
               ><span
@@ -598,7 +621,7 @@
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" /></svg></span></a
             ><a
-              href="index.html#contact"
+              href="contact.html"
               class="reveal group flex flex-col rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl"
               style="--d: 80ms"
               ><span
@@ -636,7 +659,7 @@
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" /></svg></span></a
             ><a
-              href="index.html#contact"
+              href="contact.html"
               class="reveal group flex flex-col rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl"
               style="--d: 160ms"
               ><span
@@ -674,7 +697,7 @@
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" /></svg></span></a
             ><a
-              href="index.html#contact"
+              href="contact.html"
               class="reveal flex flex-col justify-between rounded-2xl bg-primary p-6 text-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
               style="--d: 240ms"
               ><div>
@@ -913,6 +936,24 @@
           >
             Property Meets Prestige
           </p>
+          <a
+            href="contact.html"
+            class="reveal mt-10 inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-8 py-4 font-bold text-ink shadow-lg shadow-black/30 transition hover:bg-gold-light"
+            style="--d: 200ms"
+            >Connect with our SNN Family
+            <svg
+              class="h-5 w-5 shrink-0"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" /></svg
+          ></a>
         </div>
       </section>
       <section class="pb-16">
@@ -1038,7 +1079,7 @@
         </div>
       </section>
     </main>
-    <footer class="site-footer bg-primary text-slate-400 py-12 md:py-20">
+    <footer class="site-footer bg-night text-slate-400 py-12 md:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="footer-grid mb-12">
           <div>
@@ -1072,6 +1113,7 @@
               <li><a class="hover:text-white" href="properties.html#Land">Land</a></li>
               <li><a class="hover:text-white" href="about.html">About us</a></li>
               <li><a class="hover:text-white" href="index.html#expertise">What we do</a></li>
+              <li><a class="hover:text-white" href="contact.html">Contact us</a></li>
               <li><a class="hover:text-white" href="privacy.html">Privacy policy</a></li>
             </ul>
           </div>
@@ -1271,5 +1313,6 @@
     <script src="assets/images.js"></script>
     <script src="assets/leads.js" defer></script>
     <script src="assets/site.js" defer></script>
+    <script src="assets/intro.js" defer></script>
   </body>
 </html>

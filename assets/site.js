@@ -31,10 +31,15 @@
     elements.forEach((el) => observer.observe(el));
   }
 
-  /* Scroll reveal. */
+  /* Scroll reveal (starts after the launch intro, when one is playing). */
   const revealItems = Array.from(document.querySelectorAll(".reveal"));
-  if (reduceMotion) revealItems.forEach((el) => el.classList.add("in"));
-  else onceVisible(revealItems, (el) => el.classList.add("in"), 0.12);
+  const startReveal = () => {
+    if (reduceMotion) revealItems.forEach((el) => el.classList.add("in"));
+    else onceVisible(revealItems, (el) => el.classList.add("in"), 0.12);
+  };
+  if (document.documentElement.classList.contains("intro-on"))
+    window.addEventListener("snn:intro-done", startReveal, { once: true });
+  else startReveal();
 
   /* Count-up numbers: <span data-count="8.52" data-decimals="2" data-suffix="%">. */
   function countUp(el) {

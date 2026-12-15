@@ -2,6 +2,19 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <script>
+      (function () {
+        try {
+          var d = document.documentElement;
+          if (
+            !sessionStorage.getItem("snn_intro") &&
+            !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)
+          ) {
+            d.classList.add("intro-on");
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Privacy Policy | SNN Realty</title>
     <meta
@@ -31,13 +44,23 @@
     <meta name="theme-color" content="#1a2b3c" />
   </head>
   <body class="pb-20 lg:pb-0 bg-background-light font-display text-slate-900 antialiased">
+    <div id="intro" role="dialog" aria-label="SNN Realty welcome">
+      <canvas id="intro-canvas" aria-hidden="true"></canvas
+      ><img
+        class="intro-static"
+        src="assets/img/logo-3d.jpg"
+        alt="SNN Realty"
+        width="1024"
+        height="1024"
+      /><button type="button" id="intro-skip">Skip intro</button>
+    </div>
     <a
       href="#main"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:font-bold focus:text-primary"
       >Skip to content</a
     >
     <header
-      class="sticky top-0 z-40 w-full bg-background-light/90 backdrop-blur-md border-b border-primary/10"
+      class="hdr sticky top-0 z-40 w-full bg-night/95 backdrop-blur-md border-b border-white/10"
     >
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16 md:h-20">
@@ -51,27 +74,27 @@
           /></a>
           <nav class="hidden lg:flex items-center gap-8">
             <a
-              class="text-sm font-semibold hover:text-primary/70 transition-colors"
+              class="nav-link text-sm font-semibold hover:text-primary/70 transition-colors"
               href="index.html"
               >Home</a
             ><a
-              class="text-sm font-semibold hover:text-primary/70 transition-colors"
+              class="nav-link text-sm font-semibold hover:text-primary/70 transition-colors"
               href="properties.html"
               >All Properties</a
             ><a
-              class="text-sm font-semibold hover:text-primary/70 transition-colors"
+              class="nav-link text-sm font-semibold hover:text-primary/70 transition-colors"
               href="about.html"
               >About</a
             ><a
-              class="text-sm font-semibold hover:text-primary/70 transition-colors"
-              href="index.html#contact"
+              class="nav-link text-sm font-semibold hover:text-primary/70 transition-colors"
+              href="contact.html"
               >Contact</a
             >
           </nav>
           <div class="flex items-center gap-4">
             <a
               href="tel:+918088856359"
-              class="hidden lg:flex items-center gap-2 bg-primary text-white px-6 py-2.5 rounded-lg text-sm font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20"
+              class="hdr-cta hidden lg:flex items-center gap-2 bg-primary text-white px-6 py-2.5 rounded-lg text-sm font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20"
               ><svg
                 class="w-4 h-4 shrink-0"
                 viewBox="0 0 24 24"
@@ -88,7 +111,7 @@
               >+91 80888 56359</a
             >
             <button
-              class="lg:hidden h-11 w-11 flex items-center justify-center rounded-full bg-primary text-white"
+              class="menu-btn lg:hidden h-11 w-11 flex items-center justify-center rounded-full bg-primary text-white"
               id="menu-toggle"
               aria-label="Open menu"
               aria-expanded="false"
@@ -113,7 +136,7 @@
     </header>
     <div
       id="mobile-menu"
-      class="fixed inset-0 z-[60] lg:hidden bg-primary text-white flex flex-col invisible opacity-0 transition-opacity duration-300"
+      class="fixed inset-0 z-[60] lg:hidden bg-night text-white flex flex-col invisible opacity-0 transition-opacity duration-300"
       role="dialog"
       aria-modal="true"
       aria-label="Menu"
@@ -212,7 +235,7 @@
                 <path d="M5 12h14" />
                 <path d="m12 5 7 7-7 7" /></svg></span></a
           ><a
-            href="index.html#contact"
+            href="contact.html"
             class="mm-item group flex items-center justify-between py-5 border-b border-white/10 opacity-0 translate-y-4"
             ><span class="flex items-center gap-4"
               ><span class="text-xs font-bold text-accent w-6">04</span
@@ -258,7 +281,7 @@
           >
         </div>
       </div>
-      <div class="shrink-0 px-6 pb-8 pt-4 border-t border-white/10 space-y-3 bg-primary">
+      <div class="shrink-0 px-6 pb-8 pt-4 border-t border-white/10 space-y-3 bg-night">
         <a
           href="tel:+918088856359"
           class="flex items-center justify-center gap-2 w-full bg-white text-primary py-4 rounded-xl font-bold"
@@ -324,7 +347,7 @@
         To see, correct or delete your enquiry details, call or WhatsApp us on +91 80888 56359.
       </p>
     </main>
-    <footer class="site-footer bg-primary text-slate-400 py-12 md:py-20">
+    <footer class="site-footer bg-night text-slate-400 py-12 md:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="footer-grid mb-12">
           <div>
@@ -358,6 +381,7 @@
               <li><a class="hover:text-white" href="properties.html#Land">Land</a></li>
               <li><a class="hover:text-white" href="about.html">About us</a></li>
               <li><a class="hover:text-white" href="index.html#expertise">What we do</a></li>
+              <li><a class="hover:text-white" href="contact.html">Contact us</a></li>
               <li><a class="hover:text-white" href="privacy.html">Privacy policy</a></li>
             </ul>
           </div>
@@ -553,5 +577,6 @@
       >
         <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg
     ></a>
+    <script src="assets/intro.js" defer></script>
   </body>
 </html>
