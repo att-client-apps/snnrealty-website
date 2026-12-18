@@ -133,4 +133,32 @@
     chips.forEach((chip) => chip.addEventListener("click", () => apply(chip.dataset.filter)));
     apply("all");
   }
+
+  /* Scroll progress bar + back-to-top button (every page). */
+  const progress = document.createElement("div");
+  progress.id = "progress";
+  progress.setAttribute("aria-hidden", "true");
+  document.body.appendChild(progress);
+  const toTop = document.createElement("button");
+  toTop.type = "button";
+  toTop.className = "to-top";
+  toTop.setAttribute("aria-label", "Back to top");
+  toTop.innerHTML =
+    '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>';
+  toTop.addEventListener("click", () =>
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }),
+  );
+  const tools = document.createElement("aside");
+  tools.setAttribute("aria-label", "Page tools");
+  tools.className = "contents";
+  tools.appendChild(toTop);
+  document.body.appendChild(tools);
+  const onScroll = () => {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    progress.style.transform = `scaleX(${max > 0 ? Math.min(window.scrollY / max, 1) : 0})`;
+    toTop.classList.toggle("show", window.scrollY > 900);
+  };
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
 })();

@@ -86,6 +86,9 @@
             onReady: function () {
               stage.classList.add("is-live");
             },
+            onSlow: function () {
+              stage.classList.remove("is-live"); // slow device: show the static logo instead
+            },
           });
         })
         .catch(function () {

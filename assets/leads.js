@@ -246,7 +246,7 @@
           ${row("Interested in", lead.interest)}${row("Property", lead.property)}${row("Budget", lead.budget !== "Not decided" ? lead.budget : "")}${row("Call-back number", lead.phone)}
         </dl>
         <ul class="rise mt-5 space-y-2.5 text-left text-sm text-slate-600" style="--i: 4">${steps}</ul>
-        <a href="${whatsappUrl(lead)}" target="_blank" rel="noopener" class="rise mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-4 text-base font-bold text-white shadow-lg shadow-emerald-500/20 transition hover:opacity-90" style="--i: 5">
+        <a href="${whatsappUrl(lead)}" target="_blank" rel="noopener" class="rise mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0f7d41] px-6 py-4 text-base font-bold text-white shadow-lg shadow-emerald-500/20 transition hover:opacity-90" style="--i: 5">
           ${svg(ICON.whatsapp, "h-5 w-5 shrink-0")}Send on WhatsApp for a quick response
         </a>
         <div class="rise mt-4 flex items-center justify-center gap-6 text-sm font-semibold" style="--i: 6">
@@ -431,7 +431,7 @@
         <h3 id="brochure-title" class="rise mt-4 text-2xl fw8 text-primary" style="--i: 0">Thanks, ${esc(lead.name.split(/\s+/)[0])}!</h3>
         <p class="rise mt-2 text-sm text-slate-600" style="--i: 1">Your brochure is downloading. If it didn't start, use the button below.</p>
         <a href="${esc(file)}" download class="rise mt-5 flex w-full items-center justify-center gap-2 rounded-xl border-2 border-primary/15 py-3 font-bold text-primary hover:bg-slate-50" style="--i: 2">Download again</a>
-        <a href="${waLink}" target="_blank" rel="noopener" class="rise mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] px-6 py-4 font-bold text-white shadow-lg shadow-emerald-500/20 hover:opacity-90" style="--i: 3">
+        <a href="${waLink}" target="_blank" rel="noopener" class="rise mt-3 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0f7d41] px-6 py-4 font-bold text-white shadow-lg shadow-emerald-500/20 hover:opacity-90" style="--i: 3">
           ${svg(ICON.whatsapp, "h-5 w-5 shrink-0")}Chat on WhatsApp for a quick response
         </a>
         <button type="button" data-bm-close class="rise mt-4 text-sm font-semibold text-slate-500 hover:text-primary hover:underline" style="--i: 4">Close</button>

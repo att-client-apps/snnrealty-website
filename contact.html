@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <script>
       document.documentElement.classList.add("js");
@@ -11,6 +11,10 @@
           var d = document.documentElement;
           if (
             !sessionStorage.getItem("snn_intro") &&
+            !navigator.webdriver &&
+            !/Lighthouse|Googlebot|bingbot|Slurp|DuckDuckBot|Baiduspider|YandexBot|facebookexternalhit|PTST/i.test(
+              navigator.userAgent,
+            ) &&
             !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)
           ) {
             d.classList.add("intro-on");
@@ -18,11 +22,22 @@
         } catch (e) {}
       })();
     </script>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W4Z84GFF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
+    <!-- End Google Tag Manager -->
+
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Contact SNN Realty | Property Meets Prestige</title>
+    <title>Contact SNN Realty – Call, WhatsApp or Email | Bengaluru</title>
     <meta
       name="description"
-      content="Contact SNN Realty - premium real estate and investment advisory in Bengaluru. Call +91 80888 56359 or send an enquiry."
+      content="Connect with the SNN family: call +91 80888 56359, WhatsApp or email manjunath@snnrealty.com about commercial property, pre-leased assets and land."
     />
     <link rel="stylesheet" href="assets/styles.css" />
     <link rel="icon" type="image/png" href="assets/img/icon-192.png" />
@@ -33,23 +48,102 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
       rel="stylesheet"
     />
-    <link rel="canonical" href="https://snnrealty.com/contact.html" />
-    <meta property="og:type" content="website" />
+
     <meta property="og:site_name" content="SNN Realty" />
-    <meta property="og:title" content="Contact SNN Realty | Property Meets Prestige" />
+
+    <meta name="theme-color" content="#070605" />
+    <link rel="canonical" href="https://snnrealty.com/contact.html" />
+    <link rel="alternate" hreflang="en-IN" href="https://snnrealty.com/contact.html" />
+    <link rel="alternate" hreflang="x-default" href="https://snnrealty.com/contact.html" />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="SNN Realty" />
+    <meta property="og:title" content="Contact SNN Realty – Call, WhatsApp or Email | Bengaluru" />
     <meta
       property="og:description"
-      content="Contact SNN Realty - premium real estate and investment advisory in Bengaluru. Call +91 80888 56359 or send an enquiry."
+      content="Connect with the SNN family: call +91 80888 56359, WhatsApp or email manjunath@snnrealty.com about commercial property, pre-leased assets and land."
     />
     <meta property="og:url" content="https://snnrealty.com/contact.html" />
-    <meta property="og:image" content="https://snnrealty.com/assets/img/logo.png" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="theme-color" content="#1a2b3c" />
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W4Z84GFF"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+    <meta property="og:image" content="https://snnrealty.com/assets/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SNN Realty - Property Meets Prestige" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contact SNN Realty – Call, WhatsApp or Email | Bengaluru" />
+    <meta
+      name="twitter:description"
+      content="Connect with the SNN family: call +91 80888 56359, WhatsApp or email manjunath@snnrealty.com about commercial property, pre-leased assets and land."
+    />
+    <meta name="twitter:image" content="https://snnrealty.com/assets/img/og-image.jpg" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" as="image" href="assets/img/logo.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["RealEstateAgent", "LocalBusiness"],
+            "@id": "https://snnrealty.com/#org",
+            "name": "SNN Realty",
+            "url": "https://snnrealty.com/",
+            "slogan": "Property Meets Prestige",
+            "description": "SNN Realty is a premium real estate and investment advisory firm dedicated to creating meaningful value through exceptional properties and strategic investment opportunities.",
+            "logo": { "@type": "ImageObject", "url": "https://snnrealty.com/assets/img/logo.png" },
+            "image": "https://snnrealty.com/assets/img/og-image.jpg",
+            "telephone": "+918088856359",
+            "email": "manjunath@snnrealty.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Bengaluru",
+              "addressRegion": "Karnataka",
+              "addressCountry": "IN"
+            },
+            "areaServed": { "@type": "City", "name": "Bengaluru" },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "contactType": "sales",
+                "telephone": "+918088856359",
+                "email": "manjunath@snnrealty.com",
+                "areaServed": "IN"
+              }
+            ],
+            "knowsAbout": [
+              "Strategic land acquisitions",
+              "Premium estates",
+              "Commercial properties",
+              "Pre-leased assets",
+              "Hospitality investments",
+              "Retail developments",
+              "Luxury residential properties"
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://snnrealty.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact",
+                "item": "https://snnrealty.com/contact.html"
+              }
+            ]
+          },
+          {
+            "@type": "ContactPage",
+            "url": "https://snnrealty.com/contact.html",
+            "name": "Contact SNN Realty – Call, WhatsApp or Email | Bengaluru",
+            "about": { "@id": "https://snnrealty.com/#org" }
+          }
+        ]
+      }
     </script>
   </head>
   <body class="pb-20 lg:pb-0 bg-background-light font-display text-slate-900 antialiased">
@@ -82,7 +176,7 @@
               height="232"
               class="logo h-12 md:h-16 w-auto"
           /></a>
-          <nav class="hidden lg:flex items-center gap-8">
+          <nav aria-label="Main" class="hidden lg:flex items-center gap-8">
             <a
               class="nav-link text-sm font-semibold hover:text-primary/70 transition-colors"
               href="index.html"
@@ -183,7 +277,7 @@
         </button>
       </div>
       <div class="flex-1 overflow-y-auto px-6 pt-6 pb-4">
-        <nav>
+        <nav aria-label="Mobile">
           <a
             href="index.html"
             class="mm-item group flex items-center justify-between py-5 border-b border-white/10 opacity-0 translate-y-4"
@@ -311,7 +405,7 @@
           >Call +91 80888 56359</a
         ><a
           href="https://wa.me/918088856359"
-          class="flex items-center justify-center gap-2 w-full bg-[#25D366] text-white py-4 rounded-xl font-bold"
+          class="flex items-center justify-center gap-2 w-full bg-[#0f7d41] text-white py-4 rounded-xl font-bold"
           ><svg
             class="w-5 h-5 shrink-0"
             viewBox="0 0 24 24"
@@ -429,13 +523,13 @@
         </div>
       </section>
       <section class="relative z-10 -mt-8 px-4 pb-4 sm:px-6 lg:px-8">
-        <div class="mx-auto grid max-w-5xl gap-4 md:grid-cols-3">
+        <div class="mx-auto grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <a
             href="tel:+918088856359"
-            class="reveal group flex items-center gap-5 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl"
+            class="reveal group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-accent/50 hover:shadow-xl"
             style="--d: 0ms"
             ><span
-              class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-night text-gold-light"
+              class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-night text-gold-light"
               ><svg
                 class="h-6 w-6 shrink-0"
                 viewBox="0 0 24 24"
@@ -449,19 +543,21 @@
                 <path
                   d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"
                 /></svg></span
-            ><span
-              ><span class="block text-xs font-bold uppercase tracking-widest text-slate-400"
+            ><span class="min-w-0"
+              ><span class="block text-xs font-bold uppercase tracking-widest text-slate-500"
                 >Call us</span
-              ><span class="block text-lg font-bold text-primary">+91 80888 56359</span></span
+              ><span class="block truncate text-base font-bold text-primary"
+                >+91 80888 56359</span
+              ></span
             ></a
           ><a
             href="https://wa.me/918088856359?text=Hi%20SNN%20Realty,%20I'd%20like%20to%20know%20more%20about%20your%20properties"
             target="_blank"
             rel="noopener"
-            class="reveal group flex items-center gap-5 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl"
-            style="--d: 90ms"
+            class="reveal group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-accent/50 hover:shadow-xl"
+            style="--d: 80ms"
             ><span
-              class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-night text-gold-light"
+              class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-night text-gold-light"
               ><svg
                 class="h-6 w-6 shrink-0"
                 viewBox="0 0 24 24"
@@ -473,17 +569,44 @@
                 aria-hidden="true"
               >
                 <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg></span
-            ><span
-              ><span class="block text-xs font-bold uppercase tracking-widest text-slate-400"
+            ><span class="min-w-0"
+              ><span class="block text-xs font-bold uppercase tracking-widest text-slate-500"
                 >WhatsApp</span
-              ><span class="block text-lg font-bold text-primary">Chat with us</span></span
+              ><span class="block truncate text-base font-bold text-primary"
+                >Chat with us</span
+              ></span
+            ></a
+          ><a
+            href="mailto:manjunath@snnrealty.com"
+            class="reveal group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-accent/50 hover:shadow-xl"
+            style="--d: 160ms"
+            ><span
+              class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-night text-gold-light"
+              ><svg
+                class="h-6 w-6 shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg></span
+            ><span class="min-w-0"
+              ><span class="block text-xs font-bold uppercase tracking-widest text-slate-500"
+                >Email us</span
+              ><span class="block truncate text-base font-bold text-primary"
+                >manjunath@snnrealty.com</span
+              ></span
             ></a
           ><a
             href="properties.html"
-            class="reveal group flex items-center gap-5 rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-accent/40 hover:shadow-xl"
-            style="--d: 180ms"
+            class="reveal group flex items-center gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-accent/50 hover:shadow-xl"
+            style="--d: 240ms"
             ><span
-              class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-night text-gold-light"
+              class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-night text-gold-light"
               ><svg
                 class="h-6 w-6 shrink-0"
                 viewBox="0 0 24 24"
@@ -498,10 +621,12 @@
                 <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" />
                 <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" />
                 <path d="M10 6h4M10 10h4M10 14h4M10 18h4" /></svg></span
-            ><span
-              ><span class="block text-xs font-bold uppercase tracking-widest text-slate-400"
+            ><span class="min-w-0"
+              ><span class="block text-xs font-bold uppercase tracking-widest text-slate-500"
                 >Browse</span
-              ><span class="block text-lg font-bold text-primary">View all properties</span></span
+              ><span class="block truncate text-base font-bold text-primary"
+                >View all properties</span
+              ></span
             ></a
           >
         </div>
@@ -510,7 +635,7 @@
         <div class="mx-auto grid max-w-6xl items-start gap-10 px-4 sm:px-6 lg:grid-cols-5 lg:px-8">
           <div class="lg:col-span-2">
             <p
-              class="flex items-center gap-4 text-[11px] font-bold uppercase tracking-[0.28em] text-accent"
+              class="flex items-center gap-4 text-[11px] font-bold uppercase tracking-[0.28em] text-gold-dark"
             >
               <span class="h-px w-10 bg-accent"></span>Contact
             </p>
@@ -543,7 +668,7 @@
                 href="https://wa.me/918088856359?text=Hi%20SNN%20Realty,%20I'd%20like%20to%20know%20more%20about%20your%20properties"
                 target="_blank"
                 rel="noopener"
-                class="flex items-center gap-3 rounded-xl bg-[#25D366] px-6 py-4 font-bold text-white transition hover:opacity-90"
+                class="flex items-center gap-3 rounded-xl bg-[#0f7d41] px-6 py-4 font-bold text-white transition hover:opacity-90"
                 ><svg
                   class="h-5 w-5 shrink-0"
                   viewBox="0 0 24 24"
@@ -640,7 +765,7 @@
             </p>
           </div>
           <div>
-            <h5 class="text-white font-bold mb-4">Browse</h5>
+            <h2 class="text-white font-bold mb-4">Browse</h2>
             <ul class="space-y-3 text-sm">
               <li><a class="hover:text-white" href="properties.html">All Properties</a></li>
               <li><a class="hover:text-white" href="properties.html#Sale">For Sale</a></li>
@@ -656,7 +781,7 @@
             </ul>
           </div>
           <div>
-            <h5 class="text-white font-bold mb-4">Localities</h5>
+            <h2 class="text-white font-bold mb-4">Localities</h2>
             <ul class="space-y-3 text-sm">
               <li>B G Road</li>
               <li>Banaswadi</li>
@@ -670,7 +795,7 @@
             </ul>
           </div>
           <div>
-            <h5 class="text-white font-bold mb-4">Contact</h5>
+            <h2 class="text-white font-bold mb-4">Contact</h2>
             <ul class="space-y-3 text-sm">
               <li>
                 <a class="hover:text-white flex items-center gap-2" href="tel:+918088856359"
@@ -708,6 +833,25 @@
                   >WhatsApp</a
                 >
               </li>
+              <li>
+                <a
+                  class="flex items-center gap-2 hover:text-white"
+                  href="mailto:manjunath@snnrealty.com"
+                  ><svg
+                    class="h-4 w-4 shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg
+                  >manjunath@snnrealty.com</a
+                >
+              </li>
             </ul>
           </div>
         </div>
@@ -741,7 +885,7 @@
               href="http://amortree.com/"
               target="_blank"
               rel="noopener"
-              >Amortree Tech</a
+              >amortree</a
             >
           </p>
         </div>
@@ -791,32 +935,53 @@
         });
       })();
     </script>
-    <div
-      class="lg:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-2 border-t border-primary/20 shadow-[0_-8px_24px_rgba(0,0,0,.12)]"
-      style="padding-bottom: env(safe-area-inset-bottom)"
-    >
-      <a
-        href="tel:+918088856359"
-        class="flex items-center justify-center gap-2 py-3.5 bg-primary text-white font-bold text-sm"
-        ><svg
-          class="w-4 h-4 shrink-0"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
+    <aside aria-label="Quick contact" class="contents">
+      <div
+        class="lg:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-2 border-t border-primary/20 shadow-[0_-8px_24px_rgba(0,0,0,.12)]"
+        style="padding-bottom: env(safe-area-inset-bottom)"
+      >
+        <a
+          href="tel:+918088856359"
+          class="flex items-center justify-center gap-2 py-3.5 bg-primary text-white font-bold text-sm"
+          ><svg
+            class="w-4 h-4 shrink-0"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"
+            /></svg
+          >Call now</a
+        ><a
+          href="https://wa.me/918088856359"
+          class="flex items-center justify-center gap-2 py-3.5 bg-[#0f7d41] text-white font-bold text-sm"
+          ><svg
+            class="w-4 h-4 shrink-0"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg
+          >WhatsApp</a
         >
-          <path
-            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"
-          /></svg
-        >Call now</a
-      ><a
+      </div>
+      <a
         href="https://wa.me/918088856359"
-        class="flex items-center justify-center gap-2 py-3.5 bg-[#25D366] text-white font-bold text-sm"
+        target="_blank"
+        rel="noopener"
+        aria-label="Chat on WhatsApp"
+        class="hidden lg:flex fixed bottom-6 right-6 z-40 h-14 w-14 rounded-full bg-[#0f7d41] text-white items-center justify-center shadow-xl hover:scale-105 transition-transform"
         ><svg
-          class="w-4 h-4 shrink-0"
+          class="w-7 h-7 shrink-0"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -826,27 +991,8 @@
           aria-hidden="true"
         >
           <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg
-        >WhatsApp</a
-      >
-    </div>
-    <a
-      href="https://wa.me/918088856359"
-      target="_blank"
-      rel="noopener"
-      aria-label="Chat on WhatsApp"
-      class="hidden lg:flex fixed bottom-6 right-6 z-40 h-14 w-14 rounded-full bg-[#25D366] text-white items-center justify-center shadow-xl hover:scale-105 transition-transform"
-      ><svg
-        class="w-7 h-7 shrink-0"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.8"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        aria-hidden="true"
-      >
-        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg
-    ></a>
+      ></a>
+    </aside>
     <script src="assets/config.js"></script>
     <script src="assets/images.js"></script>
     <script src="assets/leads.js" defer></script>

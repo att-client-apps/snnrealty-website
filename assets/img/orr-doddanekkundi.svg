@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" preserveAspectRatio="xMidYMax slice">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1a2b3c" />
-      <stop offset="1" stop-color="#34506a" />
+      <stop offset="0" stop-color="#0d0b08" />
+      <stop offset="1" stop-color="#2b2113" />
     </linearGradient>
     <pattern id="w" width="22" height="26" patternUnits="userSpaceOnUse">
-      <rect width="22" height="26" fill="#4a6580" />
-      <rect x="4" y="5" width="10" height="13" fill="#9fb4c8" opacity=".5" />
+      <rect width="22" height="26" fill="#2a241b" />
+      <rect x="4" y="5" width="10" height="13" fill="#d9a52e" opacity=".38" />
     </pattern>
   </defs>
   <rect width="1400" height="600" fill="url(#g)" />
-  <rect x="0" y="71" width="127" height="529" fill="url(#w)" opacity="0.7" />
-  <rect x="149" y="156" width="135" height="444" fill="url(#w)" opacity="0.55" />
-  <rect x="308" y="345" width="130" height="255" fill="url(#w)" opacity="0.55" />
-  <rect x="460" y="419" width="108" height="181" fill="url(#w)" opacity="0.85" />
-  <rect x="588" y="360" width="127" height="240" fill="url(#w)" opacity="0.85" />
-  <rect x="723" y="422" width="137" height="178" fill="url(#w)" opacity="0.55" />
-  <rect x="875" y="203" width="146" height="397" fill="url(#w)" opacity="0.7" />
-  <rect x="1043" y="114" width="145" height="486" fill="url(#w)" opacity="0.55" />
-  <rect x="1205" y="397" width="133" height="203" fill="url(#w)" opacity="0.7" />
-  <rect x="1354" y="61" width="122" height="539" fill="url(#w)" opacity="0.55" />
-  <rect y="596" width="1400" height="4" fill="#b08d57" />
+  <rect x="0" y="71" width="127" height="529" fill="url(#w)" opacity="0.75" />
+  <rect x="149" y="156" width="135" height="444" fill="url(#w)" opacity="0.6" />
+  <rect x="308" y="345" width="130" height="255" fill="url(#w)" opacity="0.6" />
+  <rect x="460" y="419" width="108" height="181" fill="url(#w)" opacity="0.9" />
+  <rect x="588" y="360" width="127" height="240" fill="url(#w)" opacity="0.9" />
+  <rect x="723" y="422" width="137" height="178" fill="url(#w)" opacity="0.6" />
+  <rect x="875" y="203" width="146" height="397" fill="url(#w)" opacity="0.75" />
+  <rect x="1043" y="114" width="145" height="486" fill="url(#w)" opacity="0.6" />
+  <rect x="1205" y="397" width="133" height="203" fill="url(#w)" opacity="0.75" />
+  <rect x="1354" y="61" width="122" height="539" fill="url(#w)" opacity="0.6" />
+  <rect y="596" width="1400" height="4" fill="#d9a52e" />
 </svg>
