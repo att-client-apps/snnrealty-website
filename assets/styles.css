@@ -2296,23 +2296,53 @@ article[data-slug] .grid-cols-3 {
   height: 100%;
   display: block;
 }
+.intro-loader {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 120px;
+  height: 1px;
+  margin: -0.5px 0 0 -60px;
+  background: linear-gradient(90deg, transparent, #d9a52e, transparent);
+  transform-origin: center;
+  animation: intro-line 1.4s ease-in-out infinite;
+  transition: opacity 0.35s ease;
+}
+@keyframes intro-line {
+  0%,
+  to {
+    transform: scaleX(0.15);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+#intro.is-live .intro-loader {
+  opacity: 0;
+  animation: none;
+}
+#intro canvas {
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+#intro.is-live canvas {
+  opacity: 1;
+}
 .intro-static {
   position: relative;
   width: min(62vmin, 520px);
   height: auto;
   mix-blend-mode: screen;
   opacity: 0;
-  animation: intro-fade 1s ease 0.1s forwards;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.9s ease;
 }
-#intro.is-live .intro-static {
-  opacity: 0 !important;
-  animation: none;
+#intro.is-fallback .intro-static {
+  opacity: 1;
 }
-@keyframes intro-fade {
-  to {
-    opacity: 1;
-  }
+#intro.is-fallback .intro-loader {
+  display: none;
 }
 #intro-skip {
   position: absolute;
@@ -2334,9 +2364,16 @@ article[data-slug] .grid-cols-3 {
 #intro-skip:hover {
   background: hsla(0, 0%, 100%, 0.16);
 }
+.hero3d canvas {
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+.hero3d.is-live canvas {
+  opacity: 1;
+}
 .hero3d.is-live .hero3d-poster {
   opacity: 0;
-  transition: opacity 0.6s ease;
+  transition: opacity 0.7s ease;
 }
 :focus-visible {
   outline: 2px solid #d9a52e;

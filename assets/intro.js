@@ -51,11 +51,19 @@
       if (e.key === "Escape") finish();
     });
 
+    // No WebGL (or the bundle failed): show the static logo gently, then continue.
+    var fallback = function () {
+      var img = intro.querySelector(".intro-static");
+      if (img && img.dataset.src) img.src = img.dataset.src;
+      intro.classList.add("is-fallback");
+      setTimeout(finish, 2000);
+    };
+
     loadBundle()
       .then(function (lib) {
         if (done) return;
         if (!lib.supported()) {
-          setTimeout(finish, 1800);
+          fallback();
           return;
         }
         handle = lib.intro(document.getElementById("intro-canvas"), {
@@ -66,7 +74,7 @@
         });
       })
       .catch(function () {
-        setTimeout(finish, 1200);
+        if (!done) fallback();
       });
 
     // never keep visitors waiting on a slow connection

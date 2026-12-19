@@ -8,7 +8,7 @@
  */
 
 var SHEET_NAME = "Leads";
-var NOTIFY_EMAIL = ""; // optional: an email address to alert on every new lead
+var NOTIFY_EMAIL = "manjunath@snnrealty.com"; // every new lead is also emailed here (clear it to turn alerts off)
 var TIMEZONE = "Asia/Kolkata";
 
 var HEADERS = [
